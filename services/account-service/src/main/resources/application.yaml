@@ -1,0 +1,13 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: account-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/paypulse
+    username: paypulse
+    password: paypulse
+  jpa:
+    hibernate:
+      ddl-auto: validate
