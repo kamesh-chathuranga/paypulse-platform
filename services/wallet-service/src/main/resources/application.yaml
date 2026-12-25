@@ -4,12 +4,12 @@ server:
 
 spring:
   application:
-    name: account-service
+    name: wallet-service
   threads:
     virtual:
       enabled: true
   datasource:
-    url: jdbc:postgresql://localhost:5432/paypulse
+    url: jdbc:postgresql://localhost:5432/wallet
     username: paypulse
     password: paypulse
   jpa:

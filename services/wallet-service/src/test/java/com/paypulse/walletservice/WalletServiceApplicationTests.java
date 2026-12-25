@@ -1,10 +1,10 @@
-package com.paypulse.accountservice;
+package com.paypulse.walletservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class AccountServiceApplicationTests {
+class WalletServiceApplicationTests {
 
     @Test
     void contextLoads() {

@@ -1,13 +1,13 @@
-package com.paypulse.accountservice;
+package com.paypulse.walletservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class AccountServiceApplication {
+public class WalletServiceApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(AccountServiceApplication.class, args);
+        SpringApplication.run(WalletServiceApplication.class, args);
     }
 
 }
